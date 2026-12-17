@@ -110,10 +110,6 @@ deskripsi = {
 
 lokasi_model = "model_lanjutan_terbaik.keras"
 
-lokasi_model = (
-    "/content/drive/MyDrive/HASIL_MOBILENETV2/"
-    "model_lanjutan_terbaik.keras"
-)
 
 @st.cache_resource
 def muat_model():
