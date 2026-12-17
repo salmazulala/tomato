@@ -108,6 +108,8 @@ deskripsi = {
     "Virus_Keriting_Kuning": "Daun terindikasi mengalami gejala virus keriting kuning."
 }
 
+lokasi_model = "model_lanjutan_terbaik.keras"
+
 lokasi_model = (
     "/content/drive/MyDrive/HASIL_MOBILENETV2/"
     "model_lanjutan_terbaik.keras"
